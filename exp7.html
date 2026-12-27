@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 95%;
+            height: 130px;
+            border: 1px solid black;
+            padding: 3px;
+        }
+
+        /* Block Element */
+        header {
+            display: block;
+            background-color: lightgray;
+            text-align: center;
+            padding: 12px;
+            font-size: 14px;
+        }
+
+        /* Inline Element */
+        header span {
+            display: inline;
+            color: darkred;
+        }
+
+        /* Inline-block Navigation */
+        .menu {
+            margin-top: 10px;
+        }
+
+        .menu a {
+            display: inline-block;
+            background-color: lightblue;
+            color: darkblue;
+            text-decoration: none;
+            padding: 6px;
+            margin-right: 5px;
+            font-size: 12px;
+        }
+
+        /* Float Property */
+        .second-menu a {
+            float: left;
+            background-color: lightgreen;
+            color: darkgreen;
+            text-decoration: none;
+            padding: 6px;
+            margin-right: 5px;
+            margin-top: 8px;
+            font-size: 12px;
+        }
+
+        /* Clear Property */
+        .clear {
+            clear: both;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 12px;
+            margin-top: 10px;
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            My <span>Website</span> Navigation
+        </header>
+
+        <!-- First Navigation Menu -->
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <!-- Second Navigation Menu -->
+        <div class="second-menu">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Messages</a>
+            <a href="#">Logout</a>
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+    <!-- Copyright -->
+    <footer>
+        &copy; 2026 My Website Navigation.
+        All Rights Reserved.
+    </footer>
+    <br><br>
+    <h4 align="right"><b>YAMINI JAISWAL</b></h4>
+    <h4 align="right"><b>2026B01010393</b></h4>
+</body>
+</html>
